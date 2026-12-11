@@ -1,0 +1,219 @@
+{
+  "dataset": {
+    "n_rows": 20640,
+    "n_cols": 13,
+    "missing_before": {},
+    "corr_with_target": {
+      "bedrooms_per_room": -0.233,
+      "latitude": -0.144,
+      "longitude": -0.046,
+      "population": -0.025,
+      "population_per_household": -0.024,
+      "total_bedrooms": 0.049,
+      "households": 0.066,
+      "housing_median_age": 0.106,
+      "total_rooms": 0.134,
+      "rooms_per_household": 0.152,
+      "median_income": 0.688
+    },
+    "ocean_proximity_counts": {
+      "<1H OCEAN": 9136,
+      "INLAND": 6551,
+      "NEAR OCEAN": 2658,
+      "NEAR BAY": 2290,
+      "ISLAND": 5
+    },
+    "value_capped_rows": 992,
+    "target_mean": 206855.8,
+    "target_median": 179700.0,
+    "target_std": 115395.6,
+    "target_min": 14999.0,
+    "target_max": 500001.0
+  },
+  "regression": {
+    "linear": {
+      "mse": 5280716470.094016,
+      "rmse": 72668.53837868226,
+      "mae": 50888.66001572008,
+      "r2": 0.5970176824350761,
+      "train": {
+        "mse": 4568841694.426773,
+        "rmse": 67593.20745775253,
+        "mae": 48785.16002488508,
+        "r2": 0.6582199160539229
+      }
+    },
+    "baseline_mean": {
+      "rmse": 114485.63543099792,
+      "r2": 0.0
+    },
+    "comparisons": {
+      "ridge_alpha1": {
+        "rmse": 72666.34822123736,
+        "r2": 0.5970419730412285,
+        "mae": 50888.319653172046
+      },
+      "gradient_boosting": {
+        "rmse": 53616.34930233922,
+        "r2": 0.7806247545427015,
+        "mae": 36591.40660250039
+      }
+    },
+    "coefficients": {
+      "latitude": -56638.2,
+      "longitude": -56276.1,
+      "population": -46320.3,
+      "ocean_proximity_INLAND": -16257.0,
+      "ocean_proximity_NEAR BAY": -1718.3,
+      "population_per_household": 750.4,
+      "ocean_proximity_NEAR OCEAN": 996.6,
+      "ocean_proximity_ISLAND": 2034.4,
+      "total_bedrooms": 5307.7,
+      "total_rooms": 5881.1,
+      "rooms_per_household": 7699.4,
+      "housing_median_age": 14122.3,
+      "bedrooms_per_room": 16809.1,
+      "households": 40233.7,
+      "median_income": 78904.4
+    }
+  },
+  "classification": {
+    "threshold": 200000,
+    "positive_share": 0.42194767441860465,
+    "n_train": 16512,
+    "n_test": 4128,
+    "logistic": {
+      "accuracy": 0.8355135658914729,
+      "precision": 0.8146832445233866,
+      "recall": 0.7898966704936854,
+      "f1": 0.8020985135529001,
+      "roc_auc": 0.9141321890130236,
+      "confusion_matrix": [
+        [
+          2073,
+          313
+        ],
+        [
+          366,
+          1376
+        ]
+      ],
+      "train_accuracy": 0.8483527131782945
+    },
+    "decision_tree": {
+      "accuracy": 0.8495639534883721,
+      "precision": 0.8249275362318841,
+      "recall": 0.8168771526980482,
+      "f1": 0.8208826074415921,
+      "roc_auc": 0.917312576327852,
+      "max_depth": 6
+    },
+    "coefficients": {
+      "latitude": -3.217,
+      "longitude": -3.167,
+      "population": -1.82,
+      "ocean_proximity_INLAND": -0.352,
+      "total_bedrooms": -0.344,
+      "ocean_proximity_NEAR BAY": -0.204,
+      "ocean_proximity_NEAR OCEAN": -0.055,
+      "population_per_household": 0.043,
+      "ocean_proximity_ISLAND": 0.109,
+      "rooms_per_household": 0.262,
+      "total_rooms": 0.27,
+      "housing_median_age": 0.425,
+      "bedrooms_per_room": 0.445,
+      "households": 2.113,
+      "median_income": 2.401
+    }
+  },
+  "clustering": {
+    "features": [
+      "median_income",
+      "latitude",
+      "longitude"
+    ],
+    "k": 5,
+    "inertia": {
+      "2": 26861.0,
+      "3": 18987.2,
+      "4": 14547.5,
+      "5": 11838.4,
+      "6": 10039.0,
+      "7": 8732.4,
+      "8": 7713.7,
+      "9": 7019.7,
+      "10": 6416.7
+    },
+    "silhouette": {
+      "2": 0.5455,
+      "3": 0.5176,
+      "4": 0.4398,
+      "5": 0.3902,
+      "6": 0.4052,
+      "7": 0.3676,
+      "8": 0.3511,
+      "9": 0.352,
+      "10": 0.3452
+    },
+    "silhouette_final": 0.39017851470543174,
+    "best_silhouette_k": 2,
+    "best_silhouette": 0.5454617897767191,
+    "profiles": [
+      {
+        "cluster": 0,
+        "block_groups": 6969,
+        "median_income": 2.7,
+        "house_value": 164860.38,
+        "house_age": 29.86,
+        "rooms_per_household": 4.59,
+        "latitude": 33.99,
+        "longitude": -117.98
+      },
+      {
+        "cluster": 4,
+        "block_groups": 5520,
+        "median_income": 2.73,
+        "house_value": 144789.03,
+        "house_age": 29.82,
+        "rooms_per_household": 5.33,
+        "latitude": 38.11,
+        "longitude": -121.6
+      },
+      {
+        "cluster": 2,
+        "block_groups": 4534,
+        "median_income": 5.18,
+        "house_value": 264030.98,
+        "house_age": 26.39,
+        "rooms_per_household": 5.99,
+        "latitude": 33.87,
+        "longitude": -118.03
+      },
+      {
+        "cluster": 1,
+        "block_groups": 3011,
+        "median_income": 5.4,
+        "house_value": 280300.69,
+        "house_age": 27.26,
+        "rooms_per_household": 6.22,
+        "latitude": 37.71,
+        "longitude": -121.93
+      },
+      {
+        "cluster": 3,
+        "block_groups": 606,
+        "median_income": 10.29,
+        "house_value": 462466.68,
+        "house_age": 27.53,
+        "rooms_per_household": 7.79,
+        "latitude": 34.81,
+        "longitude": -119.14
+      }
+    ]
+  },
+  "config": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "n_features_encoded": 15
+  }
+}

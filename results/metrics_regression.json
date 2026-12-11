@@ -1,0 +1,64 @@
+{
+  "linear": {
+    "mse": 5280716470.094016,
+    "rmse": 72668.53837868226,
+    "mae": 50888.660015720074,
+    "r2": 0.5970176824350761,
+    "train": {
+      "mse": 4568841694.426773,
+      "rmse": 67593.20745775253,
+      "mae": 48785.16002488508,
+      "r2": 0.6582199160539229
+    }
+  },
+  "baseline_rmse": 114485.63543099792,
+  "comparison": [
+    {
+      "model": "Mean baseline",
+      "rmse": 114486.0,
+      "mae": 90607.0,
+      "r2": 0.0
+    },
+    {
+      "model": "Linear Regression",
+      "rmse": 72669.0,
+      "mae": 50889.0,
+      "r2": 0.597
+    },
+    {
+      "model": "Ridge (alpha=1)",
+      "rmse": 72666.0,
+      "mae": 50888.0,
+      "r2": 0.597
+    },
+    {
+      "model": "Decision Tree (depth 8)",
+      "rmse": 63926.0,
+      "mae": 42593.0,
+      "r2": 0.688
+    },
+    {
+      "model": "Gradient Boosting",
+      "rmse": 53616.0,
+      "mae": 36591.0,
+      "r2": 0.781
+    }
+  ],
+  "coefficients": {
+    "latitude": -56638.2,
+    "longitude": -56276.1,
+    "population": -46320.3,
+    "ocean_proximity_INLAND": -16257.0,
+    "ocean_proximity_NEAR BAY": -1718.3,
+    "population_per_household": 750.4,
+    "ocean_proximity_NEAR OCEAN": 996.6,
+    "ocean_proximity_ISLAND": 2034.4,
+    "total_bedrooms": 5307.7,
+    "total_rooms": 5881.1,
+    "rooms_per_household": 7699.4,
+    "housing_median_age": 14122.3,
+    "bedrooms_per_room": 16809.1,
+    "households": 40233.7,
+    "median_income": 78904.4
+  }
+}

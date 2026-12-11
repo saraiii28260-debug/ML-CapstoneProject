@@ -1,0 +1,6 @@
+model,rmse,mae,r2
+Mean baseline,114486.0,90607.0,0.0
+Linear Regression,72669.0,50889.0,0.597
+Ridge (alpha=1),72666.0,50888.0,0.597
+Decision Tree (depth 8),63926.0,42593.0,0.688
+Gradient Boosting,53616.0,36591.0,0.781

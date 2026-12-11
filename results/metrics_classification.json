@@ -1,0 +1,46 @@
+{
+  "threshold_usd": 200000,
+  "positive_share": 0.42194767441860465,
+  "logistic": {
+    "accuracy": 0.8355135658914729,
+    "precision": 0.8146832445233866,
+    "recall": 0.7898966704936854,
+    "f1": 0.8020985135529001,
+    "roc_auc": 0.9141321890130236,
+    "confusion_matrix": [
+      [
+        2073,
+        313
+      ],
+      [
+        366,
+        1376
+      ]
+    ],
+    "train_accuracy": 0.8483527131782945
+  },
+  "decision_tree": {
+    "accuracy": 0.8495639534883721,
+    "precision": 0.8249275362318841,
+    "recall": 0.8168771526980482,
+    "f1": 0.8208826074415921,
+    "roc_auc": 0.917312576327852
+  },
+  "coefficients": {
+    "latitude": -3.217,
+    "longitude": -3.167,
+    "population": -1.82,
+    "ocean_proximity_INLAND": -0.352,
+    "total_bedrooms": -0.344,
+    "ocean_proximity_NEAR BAY": -0.204,
+    "ocean_proximity_NEAR OCEAN": -0.055,
+    "population_per_household": 0.043,
+    "ocean_proximity_ISLAND": 0.109,
+    "rooms_per_household": 0.262,
+    "total_rooms": 0.27,
+    "housing_median_age": 0.425,
+    "bedrooms_per_room": 0.445,
+    "households": 2.113,
+    "median_income": 2.401
+  }
+}
